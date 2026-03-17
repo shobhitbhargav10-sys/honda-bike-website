@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honda Motorcycles | Ride the Future</title>
+    <meta name="description" content="Experience the future of riding with Honda Motorcycles. Explore our premium range of bikes and book your test ride today.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Weather Effects Helper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/rainyday.js@2.1.1/dist/rainyday.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">HONDA<span>.</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#showcase">Bikes</a></li>
+                <li><a href="#compare">Compare</a></li>
+                <li><a href="#garage">Garage</a></li>
+                <li><a href="#dealer">Dealers</a></li>
+                <li><a href="#book" class="nav-cta">Book Test Ride</a></li>
+            </ul>
+            <div class="nav-extras">
+                <button id="dark-mode-toggle"><i class="fa-solid fa-moon"></i></button>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="video-overlay"></div>
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1558981403-c5f91cbba527?q=80&w=2070&auto=format&fit=crop');"></div>
+        
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="reveal-text">Ride the <span>Future</span> <br> with Honda</h1>
+                <p class="fade-in">Experience the pinnacle of engineering and design. Built for those who dare to lead.</p>
+                <div class="hero-btns fade-in">
+                    <a href="#showcase" class="btn btn-primary">Explore Bikes <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#book" class="btn btn-secondary">Book a Test Ride</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- Bike Showcase Section -->
+    <section id="showcase" class="section showcase">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Our Lineup</span>
+                <h2 class="title">Engineered to Perform</h2>
+            </div>
+            
+            <div class="bike-grid">
+                <!-- Bike Card 1: SP125 -->
+                <div class="bike-card" data-category="commuter">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?q=80&w=800&auto=format&fit=crop" alt="Honda SP125">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda SP125</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 124cc</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> 65 kmpl</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 86,017*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 2: Shine -->
+                <div class="bike-card" data-category="commuter">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1449490231499-02a908a642bb?q=80&w=800&auto=format&fit=crop" alt="Honda Shine">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda Shine</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 124cc</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> 60 kmpl</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 79,800*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 3: Hornet 2.0 -->
+                <div class="bike-card" data-category="sports">
+                    <div class="bike-img-wrapper">
+                        <img id="hornet-img" src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=800&auto=format&fit=crop" alt="Honda Hornet 2.0">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon rev-btn" data-sound="hornet"><i class="fa-solid fa-volume-high"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda Hornet 2.0</h3>
+                        <div class="color-swatches">
+                            <span class="swatch active" data-color="red" style="background: #E40521;"></span>
+                            <span class="swatch" data-color="blue" style="background: #004AAD;"></span>
+                            <span class="swatch" data-color="grey" style="background: #4A4A4A;"></span>
+                        </div>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 184cc</span>
+                            <span><i class="fa-solid fa-fire"></i> 17 BHP</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 1,39,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 4: CB350 -->
+                <div class="bike-card" data-category="cruiser">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1614165933394-463f14068530?q=80&w=800&auto=format&fit=crop" alt="Honda CB350">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda CB350</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 348cc</span>
+                            <span><i class="fa-solid fa-gear"></i> 5 Speed</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 2,10,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 5: Activa -->
+                <div class="bike-card" data-category="scooter">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558350315-8aa00e8e4590?q=80&w=800&auto=format&fit=crop" alt="Honda Activa">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda Activa</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 109cc</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> 55 kmpl</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 76,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 6: Goldwing -->
+                <div class="bike-card" data-category="touring">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800&auto=format&fit=crop" alt="Honda Goldwing">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda Goldwing</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 1833cc</span>
+                            <span><i class="fa-solid fa-couch"></i> Luxury</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 39,20,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 7: H'ness -->
+                <div class="bike-card" data-category="cruiser">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1622306352945-8b3d640245a4?q=80&w=800&auto=format&fit=crop" alt="Honda H'ness">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda H'ness CB350</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 348cc</span>
+                            <span><i class="fa-solid fa-gear"></i> Classic</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 2,09,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 8: Dio -->
+                <div class="bike-card" data-category="scooter">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1611002214172-792c1f90b5d1?q=80&w=800&auto=format&fit=crop" alt="Honda Dio">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda Dio</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 110cc</span>
+                            <span><i class="fa-solid fa-bolt"></i> Moto-Scooter</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 70,211*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 9: CBR 650R -->
+                <div class="bike-card" data-category="sports">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=800&auto=format&fit=crop" alt="Honda CBR 650R">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda CBR 650R</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 649cc</span>
+                            <span><i class="fa-solid fa-fire"></i> 87 BHP</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 9,35,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 10: X-Blade -->
+                <div class="bike-card" data-category="commuter">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1609630875171-b132137746f2?q=80&w=800&auto=format&fit=crop" alt="Honda X-Blade">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda X-Blade</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 162cc</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> 50 kmpl</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 1,21,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 11: Africa Twin -->
+                <div class="bike-card" data-category="touring">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558981806-ec527ecb479c?q=80&w=800&auto=format&fit=crop" alt="Honda Africa Twin">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Africa Twin ADAS</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 1084cc</span>
+                            <span><i class="fa-solid fa-mountain"></i> Adventure</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 16,01,000*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bike Card 12: Livo -->
+                <div class="bike-card" data-category="commuter">
+                    <div class="bike-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?q=80&w=800&auto=format&fit=crop" alt="Honda Livo">
+                        <div class="bike-overlay-actions">
+                            <button class="btn-icon"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Honda Livo</h3>
+                        <div class="specs">
+                            <span><i class="fa-solid fa-bolt"></i> 110cc</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> 60 kmpl</span>
+                        </div>
+                        <div class="price">
+                            <span>Starting at</span>
+                            <h4>₹ 78,500*</h4>
+                        </div>
+                        <a href="#" class="btn btn-outline btn-full">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Honda In Motion: Straight Line Gallery -->
+    <section class="section lifestyle-marquee">
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1558981403-c5f91cbba527?q=80&w=800&auto=format&fit=crop" alt="Honda CBR1000RR-R">
+                    <div class="marquee-overlay"><span>CBR1000RR-R</span></div>
+                </div>
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527ecb479c?q=80&w=800&auto=format&fit=crop" alt="Honda Africa Twin">
+                    <div class="marquee-overlay"><span>AFRICA TWIN</span></div>
+                </div>
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800&auto=format&fit=crop" alt="Honda Goldwing">
+                    <div class="marquee-overlay"><span>GOLDWING</span></div>
+                </div>
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=800&auto=format&fit=crop" alt="Honda Hornet 2.0">
+                    <div class="marquee-overlay"><span>HORNET 2.0</span></div>
+                </div>
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1614165933394-463f14068530?q=80&w=800&auto=format&fit=crop" alt="Honda CB350">
+                    <div class="marquee-overlay"><span>CB350 RS</span></div>
+                </div>
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1622306352945-8b3d640245a4?q=80&w=800&auto=format&fit=crop" alt="Honda H'ness">
+                    <div class="marquee-overlay"><span>H'NESS CB350</span></div>
+                </div>
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=800&auto=format&fit=crop" alt="Honda CBR 650R">
+                    <div class="marquee-overlay"><span>CBR 650R</span></div>
+                </div>
+                <div class="marquee-item">
+                    <img src="https://images.unsplash.com/photo-1611002214172-792c1f90b5d1?q=80&w=800&auto=format&fit=crop" alt="Honda Dio">
+                    <div class="marquee-overlay"><span>DIO 125</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VTEC Vault: Heritage & Engineering -->
+    <section class="section vtec-vault">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Engineering Heritage</span>
+                <h2 class="title">The VTEC Vault</h2>
+                <p>Journey through the milestones of Honda's racing DNA and engineering excellence.</p>
+            </div>
+            
+            <div class="vault-grid">
+                <div class="heritage-timeline">
+                    <div class="timeline-item">
+                        <span class="year">1948</span>
+                        <div class="content">
+                            <h4>Foundation</h4>
+                            <p>Soichiro Honda establishes Honda Motor Co., Ltd.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item active">
+                        <span class="year">1989</span>
+                        <div class="content">
+                            <h4>VTEC Birth</h4>
+                            <p>The first high-performance VTEC engine is introduced to the world.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2026</span>
+                        <div class="content">
+                            <h4>Electric Future</h4>
+                            <p>Continuing the legacy with high-performance EV mobility.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="vault-display">
+                    <div class="blueprint-card">
+                        <img src="https://images.unsplash.com/photo-1486497394884-8fd4f117d830?q=80&w=800&auto=format&fit=crop" alt="VTEC Engineering">
+                        <div class="blueprint-overlay">
+                            <button class="btn btn-primary btn-sm">Deep Dive</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Million Mile Map: Community Reliability -->
+    <section class="section community-map">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Reliability Realized</span>
+                <h2 class="title">Million Mile Map</h2>
+                <p>Live stories from Honda owners hitting incredible milestones across the country.</p>
+            </div>
+            
+            <div class="map-interactive-container">
+                <div class="map-bg">
+                    <!-- Placeholder for interactive map -->
+                    <div class="map-pin pin-1" data-owner="Arjun" data-miles="120,000">
+                        <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=100&auto=format&fit=crop" alt="Owner 1">
+                    </div>
+                    <div class="map-pin pin-2" data-owner="Sarah" data-miles="85,000">
+                        <img src="https://images.unsplash.com/photo-1558981403-c5f91cbba527?q=80&w=100&auto=format&fit=crop" alt="Owner 2">
+                    </div>
+                </div>
+                <div class="owner-story-card" id="story-card">
+                    <div class="story-img">
+                        <img id="story-thumb" src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=300&auto=format&fit=crop" alt="Owner Story">
+                    </div>
+                    <div class="story-content">
+                        <h4 id="story-name">Arjun V.</h4>
+                        <span class="miles-tag" id="story-miles">120,000 KM</span>
+                        <p id="story-text">"My Hornet has been through 12 states and every terrain imaginable. Still purrs like day one."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local Owner Spotlights -->
+    <section class="section owner-spotlights">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">The Honda Life</span>
+                <h2 class="title">Owner Spotlights</h2>
+            </div>
+            
+            <div class="spotlight-carousel">
+                <div class="spotlight-item">
+                    <div class="spotlight-img">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" alt="Owner 1">
+                    </div>
+                    <div class="spotlight-text">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <h3>"The CB350 isn't just a bike; it's a statement of class."</h3>
+                        <p><strong>- Rohan S., Architect</strong></p>
+                        <a href="#" class="btn btn-outline btn-sm">Read Full Story</a>
+                    </div>
+                </div>
+                
+                <div class="spotlight-item">
+                    <div class="spotlight-img">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop" alt="Owner 2">
+                    </div>
+                    <div class="spotlight-text">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <h3>"Every corner feels like an invitation to lean with the Hornet."</h3>
+                        <p><strong>- Ananya R., Professional Rider</strong></p>
+                        <a href="#" class="btn btn-outline btn-sm">Read Full Story</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commute Calculator -->
+    <section class="section commute-calc">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Efficiency Calculator</span>
+                <h2 class="title">Cost to Own Commute Calculator</h2>
+                <p>Calculate your potential savings based on your daily ride.</p>
+            </div>
+            
+            <div class="calc-grid">
+                <div class="calc-inputs">
+                    <div class="form-group">
+                        <label>Daily Commute Distance (KM)</label>
+                        <input type="range" min="1" max="200" value="40" class="range-slider" id="commute-distance">
+                        <span class="range-val" id="dist-val">40 KM</span>
+                    </div>
+                    <div class="form-group">
+                        <label>Current Petrol Price (per Litre)</label>
+                        <input type="number" value="105" id="fuel-price">
+                    </div>
+                    <div class="form-group">
+                        <label>Compare With</label>
+                        <select id="calc-bike-select">
+                            <option value="65">Honda SP125 (65 kmpl)</option>
+                            <option value="60">Honda Shine (60 kmpl)</option>
+                            <option value="55">Honda Activa (55 kmpl)</option>
+                            <option value="50">Honda Dio (50 kmpl)</option>
+                            <option value="45" selected>Honda Hornet 2.0 (45 kmpl)</option>
+                            <option value="35">Honda CB350 / H'ness (35 kmpl)</option>
+                            <option value="15">Honda Goldwing (15 kmpl)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="calc-results">
+                    <div class="savings-card">
+                        <h3>Weekly Savings Estimate</h3>
+                        <div class="savings-value">₹ <span id="weekly-cost">---</span></div>
+                        <p>Estimated monthly expenditure: ₹ <span id="monthly-cost">---</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Virtual Mechanic -->
+    <div class="virtual-mechanic-trigger" id="mechanic-toggle">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+        <span>Virtual Mechanic</span>
+    </div>
+
+    <div class="mechanic-panel hidden" id="mechanic-panel">
+        <div class="mechanic-header">
+            <h4><i class="fa-solid fa-robot"></i> Honda AI Mechanic</h4>
+            <button id="close-mechanic">&times;</button>
+        </div>
+        <div class="chat-container" id="chat-box">
+            <div class="message bot">
+                Hello! I'm your Virtual Mechanic. Describe any dashboard lights or noises, and I'll help you diagnose them.
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="mechanic-input" placeholder="Type your issue (e.g. 'Red oil light')">
+            <button id="send-mechanic"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Environment & Lighting Simulator -->
+    <section class="section environment-sim">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Experience Everywhere</span>
+                <h2 class="title">Dynamic Environment Simulator</h2>
+            </div>
+            
+            <div class="sim-wrapper">
+                <div class="sim-display" id="env-display">
+                    <img src="https://images.unsplash.com/photo-1558981285-6f0c94958bb6?q=80&w=1200&auto=format&fit=crop" alt="Honda Dynamic View">
+                    <div class="rain-overlay" id="rain-layer"></div>
+                    <div class="night-overlay" id="night-layer"></div>
+                </div>
+                <div class="sim-controls">
+                    <button class="env-btn active" data-env="day"><i class="fa-solid fa-sun"></i> High Noon</button>
+                    <button class="env-btn" data-env="night"><i class="fa-solid fa-moon"></i> Cyber Night</button>
+                    <button class="env-btn" data-env="rain"><i class="fa-solid fa-cloud-showers-heavy"></i> Stormy Ride</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifestyle Matchmaker Quiz -->
+    <section class="section lifestyle-quiz">
+        <div class="container">
+            <div class="quiz-card">
+                <div id="quiz-intro">
+                    <span class="subtitle">Personalized Matching</span>
+                    <h2>Find Your Honda Personality</h2>
+                    <p>Tell us how you live, and we'll show you what to ride.</p>
+                    <button class="btn btn-primary" id="start-quiz">Start Discovery</button>
+                </div>
+                
+                <div id="quiz-question" class="hidden">
+                    <div class="progress-bar"><div class="progress"></div></div>
+                    <h3 id="question-text">Question goes here?</h3>
+                    <div class="options-grid" id="options-container">
+                        <!-- Options injected via JS -->
+                    </div>
+                </div>
+
+                <div id="quiz-result" class="hidden">
+                    <span class="subtitle">It's a Match!</span>
+                    <h2 id="match-name">Honda Hornet 2.0</h2>
+                    <div class="match-display">
+                        <img id="match-img" src="" alt="Your Match" style="display: none;">
+                    </div>
+                    <button class="btn btn-primary" id="reset-quiz">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- X-Ray & Performance Section -->
+    <section class="section xray-experience">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Engineering Marvel</span>
+                <h2 class="title">The Heart of Innovation</h2>
+                <p>Slide to explore the advanced VTEC engineering beneath the surface.</p>
+            </div>
+            
+            <div class="xray-container">
+                <div class="xray-image-wrapper">
+                    <!-- Base (Internal) Image -->
+                    <img src="https://images.unsplash.com/photo-1502743780242-f10d2ce370f3?q=80&w=1200&auto=format&fit=crop" class="xray-base" alt="Honda Internal Mechanicals">
+                    <!-- Overlay (Exterior) Image -->
+                    <div class="xray-overlay">
+                        <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=1200&auto=format&fit=crop" class="xray-top" alt="Honda Exterior Shell">
+                    </div>
+                    <!-- Slider Handle -->
+                    <div class="xray-handle">
+                        <div class="handle-line"></div>
+                        <div class="handle-circle">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+                    </div>
+                    <input type="range" min="0" max="100" value="50" class="xray-slider" id="xray-slider">
+                </div>
+                
+                <div class="xray-labels">
+                    <span class="label-left">VTEC INTERNAL</span>
+                    <span class="label-right">PREMIUM EXTERIOR</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured-banner">
+        <div class="container banner-content">
+            <div class="banner-text">
+                <div class="rev-indicator">
+                    <button class="rev-pulse-btn" id="main-rev-btn">
+                        <i class="fa-solid fa-play"></i>
+                        <span>REV ENGINE</span>
+                    </button>
+                </div>
+                <h2>The All New <span>CB350 RS</span></h2>
+                <p>Live your story. Retro style meets modern performance.</p>
+                <div class="specs-mini">
+                    <div class="spec-item">
+                        <span class="val">348.36</span>
+                        <span class="lbl">cc Engine</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="val">30</span>
+                        <span class="lbl">Nm Torque</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="val">Digital</span>
+                        <span class="lbl">Console</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary">Know More</button>
+            </div>
+            <div class="bike-large-display">
+                <img src="https://images.unsplash.com/photo-1614165933394-463f14068530?q=80&w=1000&auto=format&fit=crop" alt="Honda Premium Series">
+            </div>
+        </div>
+    </section>
+
+    <!-- Compare Tool Section -->
+    <section id="compare" class="section compare">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Comparison</span>
+                <h2 class="title">Find Your Perfect Match</h2>
+            </div>
+            
+            <div class="compare-tool">
+                <div class="compare-selector">
+                    <div class="bike-select">
+                        <label>Bike 1</label>
+                        <select id="bike1">
+                            <option value="sp125">Honda SP125</option>
+                            <option value="shine">Honda Shine</option>
+                            <option value="hornet">Honda Hornet 2.0</option>
+                            <option value="cb350">Honda CB350 RS</option>
+                            <option value="activa" selected>Honda Activa</option>
+                            <option value="goldwing">Honda Goldwing</option>
+                            <option value="hness">Honda H'ness CB350</option>
+                            <option value="dio">Honda Dio</option>
+                            <option value="cbr650r">Honda CBR 650R</option>
+                            <option value="xblade">Honda X-Blade</option>
+                            <option value="africatwin">Africa Twin</option>
+                            <option value="livo">Honda Livo</option>
+                        </select>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="bike-select">
+                        <label>Bike 2</label>
+                        <select id="bike2">
+                            <option value="sp125">Honda SP125</option>
+                            <option value="shine">Honda Shine</option>
+                            <option value="hornet" selected>Honda Hornet 2.0</option>
+                            <option value="cb350">Honda CB350 RS</option>
+                            <option value="activa">Honda Activa</option>
+                            <option value="goldwing">Honda Goldwing</option>
+                            <option value="hness">Honda H'ness CB350</option>
+                            <option value="dio">Honda Dio</option>
+                            <option value="cbr650r">Honda CBR 650R</option>
+                            <option value="xblade">Honda X-Blade</option>
+                            <option value="africatwin">Africa Twin</option>
+                            <option value="livo">Honda Livo</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="compare-results">
+                    <div class="compare-row">
+                        <span class="label">Engine</span>
+                        <span class="val1">184.4cc</span>
+                        <span class="val2">348.36cc</span>
+                    </div>
+                    <div class="compare-row">
+                        <span class="label">Max Power</span>
+                        <span class="val1">12.7 kW</span>
+                        <span class="val2">15.5 kW</span>
+                    </div>
+                    <div class="compare-row">
+                        <span class="label">Max Torque</span>
+                        <span class="val1">16.1 Nm</span>
+                        <span class="val2">30 Nm</span>
+                    </div>
+                    <div class="compare-row">
+                        <span class="label">Brakes</span>
+                        <span class="val1">Dual Disc (ABS)</span>
+                        <span class="val2">Dual Disc (ABS)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dealer & Booking Grid -->
+    <section class="section dealer-booking">
+        <div class="container split-grid">
+            <!-- Dealer Locator -->
+            <div id="dealer" class="dealer-locator">
+                <div class="sub-section-header">
+                    <h3>Find a Dealer</h3>
+                    <p>Locate the nearest Honda showroom or service center.</p>
+                </div>
+                <div class="search-box">
+                    <input type="text" placeholder="Enter City or Pincode">
+                    <button class="btn btn-primary"><i class="fa-solid fa-location-dot"></i></button>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item active">
+                        <div class="dealer-info">
+                            <h5>Premium Honda - Mumbai</h5>
+                            <p>Plot No. 42, Western Express Highway, Andheri East</p>
+                            <span><i class="fa-solid fa-phone"></i> +91 98765 43210</span>
+                        </div>
+                        <a href="https://maps.google.com" target="_blank" class="map-link">Map</a>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="dealer-info">
+                            <h5>Unity Honda - Bandra</h5>
+                            <p>S.V. Road, Near Station, Bandra West</p>
+                            <span><i class="fa-solid fa-phone"></i> +91 98765 55555</span>
+                        </div>
+                        <a href="#" class="map-link">Map</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soundboard Section -->
+            <div class="soundboard-container">
+                <div class="sub-section-header">
+                    <h3>The Sound of Honda</h3>
+                    <p>Master the symphony of performance.</p>
+                </div>
+                <div class="soundboard-grid">
+                    <div class="sound-item" data-type="startup">
+                        <i class="fa-solid fa-key"></i>
+                        <span>Ignition</span>
+                    </div>
+                    <div class="sound-item" data-type="idle">
+                        <i class="fa-solid fa-wind"></i>
+                        <span>Idle Purr</span>
+                    </div>
+                    <div class="sound-item" data-type="rev">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <span>Full Throttle</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Booking Form -->
+            <div id="book" class="booking-form">
+                <div class="sub-section-header">
+                    <h3>Book Test Ride</h3>
+                    <p>Schedule your experience now.</p>
+                </div>
+                <form id="test-ride-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-row">
+                        <select id="model-select" required>
+                            <option value="" disabled selected>Select Bike Model</option>
+                            <option value="sp125">Honda SP125</option>
+                            <option value="shine">Honda Shine</option>
+                            <option value="hornet">Honda Hornet 2.0</option>
+                            <option value="cb350">Honda CB350 RS</option>
+                            <option value="activa">Honda Activa</option>
+                            <option value="goldwing">Honda Goldwing</option>
+                            <option value="hness">Honda H'ness CB350</option>
+                            <option value="dio">Honda Dio</option>
+                            <option value="cbr650r">Honda CBR 650R</option>
+                            <option value="xblade">Honda X-Blade</option>
+                            <option value="africatwin">Africa Twin</option>
+                            <option value="livo">Honda Livo</option>
+                        </select>
+                        <select id="city-select" required>
+                            <option value="" disabled selected>Select City</option>
+                            <option value="mumbai">Mumbai</option>
+                            <option value="delhi">Delhi</option>
+                            <option value="bangalore">Bangalore</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" id="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dream Garage Dashboard -->
+    <section id="garage" class="section dream-garage">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Your Collection</span>
+                <h2 class="title">My Dream Garage</h2>
+                <p>Bikes you've liked will appear here. Build your ultimate Honda collection.</p>
+            </div>
+            <div id="garage-grid" class="bike-grid">
+                <!-- Garage items injected via JS -->
+                <div class="empty-garage-msg">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <p>Your garage is empty. Start liking bikes to fill it up!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <a href="#">HONDA<span>.</span></a>
+                </div>
+                <p>Setting standards in mobility and innovation across the globe.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h6>Models</h6>
+                <ul>
+                    <li><a href="#">Commuters</a></li>
+                    <li><a href="#">Sports</a></li>
+                    <li><a href="#">Cruisers</a></li>
+                    <li><a href="#">Scooters</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h6>Services</h6>
+                <ul>
+                    <li><a href="#">BigWing</a></li>
+                    <li><a href="#">Showroom Locator</a></li>
+                    <li><a href="#">Service Booking</a></li>
+                    <li><a href="#">Roadside Assistance</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h6>Newsletter</h6>
+                <p>Get latest updates on new launches.</p>
+                <div class="newsletter-field">
+                    <input type="email" placeholder="Your email">
+                    <button><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <p>&copy; 2026 Honda Motor Co., Ltd. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
